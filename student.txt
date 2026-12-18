@@ -1,0 +1,7 @@
+student name
+age 
+course
+Phone number
+
+
+/nage/n age/n age/n age/n age/n age
